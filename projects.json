@@ -160,5 +160,12 @@
     "icon": "📻",
     "url": "https://radiosmart.pages.dev/",
     "type": "external"
+  },
+  {
+    "id": "pw",
+    "name": "(PW)Perfect War",
+    "icon": "🎮",
+    "url": "https://perfect-war.pages.dev/",
+    "type": "external"
   }
 ]
